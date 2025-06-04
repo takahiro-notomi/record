@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-require_once(__DIR__.'/../auth/auth_login.php');
+require_once(__DIR__ . '/../auth/auth_login.php');
 
 
 
@@ -10,9 +10,9 @@ check_login();
 
 ?>
 
-
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,6 +22,7 @@ check_login();
     <link rel="stylesheet" href="../../css/page/home.css">
     <title>RECORD</title>
 </head>
+
 <body>
     <!-- ここからヘッダー -->
     <header>
@@ -29,12 +30,27 @@ check_login();
     </header>
 
     <main>
-        <h1 class="title">HOME</h1>
+        <section id="profil">
+            <div class="profile_img">
+                <img class="profileIcon" src="" alt="プロフィールアイコン">
+            </div>
+
+            <div class="user_inf">
+                <p class="name">User Name</p>
+                <p class="uid">UID - </p>
+            </div>
+            <div class="button_flex">
+                <a href="">設定</a>
+                <a href="">プロフィールを編集</a>
+            </div>
+        </section>
 
         <section id="profil">
-            <h2>PROFIL</h2>
-            <p class="name">ユーザーネーム：<span class="user_inf"><?php echo $_SESSION['auth_name'];?></span></p>
-            <p class="mail">メールアドレス：<span class="user_inf"><?php echo $_SESSION['auth_mail'];?></span></p>
+            <!-- <img class="profileIcon" src="" alt="プロフィールアイコン"> -->
+            <div class="userInfo">
+                <p class="name">ユーザーネーム：<span class="user_inf"><?php echo $_SESSION['auth_name']; ?></span></p>
+                <p class="mail">メールアドレス：<span class="user_inf"><?php echo $_SESSION['auth_mail']; ?></span></p>
+            </div>
         </section>
 
         <!-- <section id="">
@@ -47,4 +63,5 @@ check_login();
 
     </footer>
 </body>
+
 </html>

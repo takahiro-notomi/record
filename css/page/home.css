@@ -3,29 +3,16 @@ main {
 }
 
 section {
-    width: 30rem;
-    padding: 2rem 4rem;
     margin: 2rem auto;
     border-radius: 0.5rem;
     background-color: #ffffff;
-    box-shadow: 0em 0rem 1rem rgb(202, 202, 202);
 }
 
 section h2 {
     margin-bottom: 2rem;
 }
 
-.title {
+.user_inf, .button_flex {
     width: 30rem;
     margin: auto;
-    padding-left: 0.5rem;
-}
-
-#profil p{
-    margin: 1rem 0;
-    font-weight: bold;
-}
-
-#profil span {
-    font-weight: normal;
 }
