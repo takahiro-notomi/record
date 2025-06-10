@@ -32,31 +32,24 @@ check_login();
     <main>
         <section id="profil">
             <div class="profile_img">
-                <img class="profileIcon" src="" alt="プロフィールアイコン">
+                <img class="profileIcon" src="../../img/user_icon/icon.jpg" alt="プロフィールアイコン">
             </div>
 
             <div class="user_inf">
                 <p class="name"><?php echo $_SESSION['auth_name']; ?></p>
-                <p class="uid">UID - </p>
+                <p class="uid">UID - 0000000001</p>
             </div>
 
             <div class="button_flex">
-                <a href="">設定</a>
-                <a href="">プロフィールを編集</a>
+                <a class="setting" href="">設定</a>
+                <a class="edit_profile" href="">プロフィールを編集</a>
             </div>
         </section>
 
-        <!-- <section id="profil">
-            <img class="profileIcon" src="" alt="プロフィールアイコン">
-            <div class="userInfo">
-                <p class="name">ユーザーネーム：<span class="user_inf"><?php echo $_SESSION['auth_name']; ?></span></p>
-                <p class="mail">メールアドレス：<span class="user_inf"><?php echo $_SESSION['auth_mail']; ?></span></p>
-            </div>
-        </section> -->
+        <section id="user_post_list">
+            あ
+        </section>
 
-        <!-- <section id="">
-
-        </section> -->
     </main>
 
     <!-- ここからフッター -->
