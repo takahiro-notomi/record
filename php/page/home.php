@@ -30,7 +30,7 @@ check_login();
     </header>
 
     <main>
-        <section id="profil">
+        <section id="profile">
             <div class="profile_img">
                 <img class="profileIcon" src="../../img/user_icon/icon.jpg" alt="プロフィールアイコン">
             </div>
