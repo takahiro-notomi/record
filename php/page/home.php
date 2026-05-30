@@ -37,7 +37,7 @@ check_login();
 
             <div class="user_inf">
                 <p class="name"><?php echo $_SESSION['auth_name']; ?></p>
-                <p class="uid">UID - 0000000001</p>
+                <p class="mail"><?php echo $_SESSION['auth_mail']; ?></p>
             </div>
 
             <div class="button_flex">
@@ -47,7 +47,7 @@ check_login();
         </section>
 
         <section id="user_post_list">
-            あ
+
         </section>
 
     </main>

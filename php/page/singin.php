@@ -41,14 +41,6 @@ if(isset($_POST['name']) && isset($_POST['mail']) && isset($_POST['password'])) 
     <!-- ここからフォーム -->
     <main>
 
-    <section id="result">
-        <?php
-        if (isset($massage)) {
-            echo $massage;
-        }
-        ?>
-    </section>
-
         <form class="newRegistration" action="./singin.php" method="post">
             <h2 class="title">新規登録</h2>
 

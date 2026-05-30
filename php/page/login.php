@@ -12,7 +12,7 @@ if (isset($_POST['mail']) && isset($_POST['password'])) {
     $license = login($_POST['mail'], $_POST['password']);
     if($license === true) {
         set_token($_POST['mail'], "");
-        redirect('http://localhost:8888/record/php/page/home.php');
+        redirect('/record/php/page/home.php');
         $massage = "ログイン成功！";
     } else {
         $massage = "パスワードとメールアドレスのいずれかに間違いがあるか、アカウントが存在しないようです。";
@@ -42,13 +42,6 @@ if (isset($_POST['mail']) && isset($_POST['password'])) {
 
     <!-- ここからフォーム -->
     <main>
-        <section id="result">
-            <?php
-            if (isset($massage)) {
-                echo $massage;
-            }
-            ?>
-        </section>
 
         <form class="newRegistration" action="./login.php" method="post">
             <h2 class="title">ログイン</h2>

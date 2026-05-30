@@ -33,7 +33,7 @@ function set_cookie($cookieNmae, $cookieContents) {
             'expires' => time() + 60 * 60 * 24 * 7, // 1週間
             'path' => '/',
             'domain' => 'localhost', // 自分のドメイン
-            'secure' => true,      // HTTPS通信でのみ送信
+            'secure' => false,     // ローカル開発環境のためHTTPを許可
             'httponly' => true,    // JavaScriptからアクセス不可
             'samesite' => 'Strict' // 外部からの送信ブロック
         ]
@@ -83,6 +83,6 @@ function check_token() {
         set_token($_COOKIE['auth_mail'], $result[0]['name']);
     } else {
         erase_session();
-        redirect('http://localhost:8888/record/php/page/login.php');
+        redirect('/record/php/page/login.php');
     }
 }

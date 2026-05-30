@@ -35,6 +35,6 @@ function check_login() {
     } else if(isset($_COOKIE['auth_mail'])) {
         check_token();
     } else {
-        redirect('http://localhost:8888/record/php/page/login.php');
+        redirect('/record/php/page/login.php');
     }
 }
