@@ -13,7 +13,7 @@ if(isset($_POST['name']) && isset($_POST['mail']) && isset($_POST['password'])) 
 
     if($license === true) {
         set_token($_POST['mail'], $_POST['name']);
-        redirect('http://localhost:8888/record/php/page/home.php');
+        redirect('/record/php/page/home.php');
     } else {
         $massage = "このメールアドレスはすでに使用されているようです。";
     }
