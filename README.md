@@ -10,6 +10,36 @@
 
 ---
 
+## 画面
+
+**新規登録**（`singin.php`）と **ログイン**（`login.php`）
+
+<p>
+  <img src="docs/images/signup.png" alt="新規登録画面。ユーザー名・メールアドレス・パスワードの入力欄と登録ボタン" width="49%">
+  <img src="docs/images/login.png" alt="ログイン画面。メールアドレス・パスワードの入力欄とログインボタン" width="49%">
+</p>
+
+**ホーム**（`home.php`）：ログイン中のユーザーの名前とメールアドレスを表示する
+
+<img src="docs/images/home.png" alt="ホーム画面。アイコン・名前・メールアドレスと、設定・プロフィール編集のボタン" width="70%">
+
+「設定」「プロフィールを編集」のボタンは見た目だけで、中身はまだありません。
+
+### 画面の移り変わり
+
+```mermaid
+flowchart LR
+    S[新規登録<br>singin.php] -- 登録できた --> H[ホーム<br>home.php]
+    S -- メールが登録済み --> S
+    L[ログイン<br>login.php] -- パスワードが一致 --> H
+    L -- 一致しない --> L
+    H -. 開いたときに<br>ログインを確認できない .-> L
+```
+
+ホームは、セッションか Cookie でログインを確認できればそのまま表示します（確認のしかたは次の章）。
+
+---
+
 ## しくみの全体像
 
 ページを開くたびに `check_login()` が 3 つの関門を順に確かめます。
@@ -133,6 +163,7 @@ php/
     user_db.php         接続情報（環境変数から読む）
     utile.php           h()（エスケープ）と redirect()
 sql/table.sql           users テーブル
+docs/images/            この README の画面画像
 debug/                  UA の確認、セッション・Cookie の手動リセット
 ```
 
